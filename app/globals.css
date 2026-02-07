@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  --background: 255 255 255;
+  --foreground: 23 23 23;
+  --card: 255 255 255;
+  --card-foreground: 23 23 23;
+  --primary: 37 99 235; /* Blue-600 */
+  --primary-foreground: 255 255 255;
+  --destructive: 220 38 38; /* Red-600 */
+  --muted: 245 245 245;
+  --border: 229 229 229;
+}
+
+body {
+  color: rgb(var(--foreground));
+  background: #f8fafc; /* Slate-50 */
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* --- Hackathon "Cheat Code" Classes --- */
+
+@layer components {
+  /* Makes your Dashboard Cards look "SaaS" quality instantly */
+  .dashboard-card {
+    @apply bg-white border border-gray-200 rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow duration-200;
+  }
+
+  /* A nice primary button */
+  .btn-primary {
+    @apply bg-blue-600 text-white px-4 py-2 rounded-lg font-medium hover:bg-blue-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  /* A nice secondary/ghost button */
+  .btn-secondary {
+    @apply bg-gray-100 text-gray-900 px-4 py-2 rounded-lg font-medium hover:bg-gray-200 transition-colors;
+  }
+
+  /* The "Terminal" look for the Agent Logs */
+  .agent-terminal {
+    @apply bg-gray-900 text-green-400 font-mono text-sm p-4 rounded-lg overflow-y-auto border border-gray-700 shadow-inner;
+  }
+}

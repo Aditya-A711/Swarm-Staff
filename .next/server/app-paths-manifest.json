@@ -1,0 +1,4 @@
+{
+  "/page": "app/page.js",
+  "/api/allocate/route": "app/api/allocate/route.js"
+}

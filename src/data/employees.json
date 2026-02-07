@@ -1,0 +1,47 @@
+[
+  {
+    "id": "alice",
+    "name": "Alice",
+    "role": "Lead",
+    "skills": {
+      "Architecture": {
+        "name": "Architecture",
+        "confidence": 0.95,
+        "experiencePoints": 1500
+      }
+    },
+    "calendarId": "cal-alice",
+    "pendingBids": [],
+    "completedProjects": []
+  },
+  {
+    "id": "bob",
+    "name": "Bob",
+    "role": "Junior",
+    "skills": {
+      "React": {
+        "name": "React",
+        "confidence": 0.2,
+        "experiencePoints": 50
+      }
+    },
+    "calendarId": "cal-bob",
+    "pendingBids": [],
+    "completedProjects": []
+  },
+  {
+    "id": "charlie",
+    "name": "Charlie",
+    "role": "Senior",
+    "skills": {
+      "SQL": {
+        "name": "SQL",
+        "confidence": 0.9,
+        "experiencePoints": 800
+      }
+    },
+    "calendarId": "cal-charlie",
+    "pendingBids": [],
+    "completedProjects": []
+  }
+]
